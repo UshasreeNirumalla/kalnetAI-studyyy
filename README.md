@@ -75,7 +75,7 @@ https://github.com/UshasreeNirumalla/kalnetAI-studyyy
 
 Vercel Deployment Link
 
-https://kalnetAI-studyyy.vercel.app
+https://kalnet-ai-studyyy.vercel.app/
 
 Author
 
